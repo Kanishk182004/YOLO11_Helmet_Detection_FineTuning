@@ -1,0 +1,13 @@
+venv/
+runs/
+
+__pycache__/
+*.pyc
+
+explore.py
+image.png
+
+*.pt
+
+helmet_dataset/images/
+helmet_dataset/labels/
